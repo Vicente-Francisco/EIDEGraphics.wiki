@@ -1,0 +1,2 @@
+Es, por tanto, el propio sensor -y el uso previsto del mismo- el que fija la tensión de referencia. Por ejemplo, un LM35 convencional con encapsulado a prueba de agua (el chino que se encuentra a patadas en Internet, vamos) soporta 100 ºC: 1,0 voltios como máximo. Como una de las tensiones de referencia del ADS1115 es 1,024 voltios, parece que esta es la ideal para esta situación. No hay ningún inconveniente en fijarla con la orden miBus.setGain(2) y, después, dar la orden de conversión.
+Pero, si podemos automatizar el proceso -se debe poder, ya que el senso
